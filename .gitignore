@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.DS_Store
+coverage/
+.nyc_output/
+*.tgz
+plugins/
+data/
+logs/
+pids/
+*.pid
+secrets/
